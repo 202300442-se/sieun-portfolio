@@ -43,3 +43,6 @@ body{font-weight:300;word-break:keep-all;overflow-wrap:normal}h1,h2,h3,h4{font-f
 /* 2026-11-28 readability: 휴대전화 최소 글자 크기 */
 .brand-frame{flex-wrap:wrap;row-gap:2px}
 @media(max-width:600px){.brand-frame>span:not(.profile-code){display:none}.log-summary,.log-card details p,.content-links p,.facts dd,.project-details>div{font-size:14px}.navigation nav a{font-size:12px;letter-spacing:.04em}}
+/* 학기 회고 */
+.reflection{border-top:1px solid #aeb5a7}.reflection-body{max-width:760px;margin-left:auto}.reflection-body p{font-size:16px;line-height:1.95;color:#20251f;font-weight:400;margin-bottom:24px}.reflection-body .text-link{margin-top:12px}@media(max-width:600px){.reflection-body p{font-size:15px;line-height:1.9}}
+@media(max-width:600px){html{scroll-padding-top:150px}.navigation{min-height:0}.navigation nav{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:-20px;padding-right:20px}.navigation nav::-webkit-scrollbar{display:none}.navigation nav a{flex:none}}

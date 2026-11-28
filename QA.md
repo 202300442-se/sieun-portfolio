@@ -69,3 +69,10 @@ GitHub Actions Deploy portfolio #6 성공(run 37187087692), 공개 사이트에�
 - `portfolio.css`에서 8~11px 글자 크기 21곳을 12px로 상향. 휴대전화(600px 이하)에서 공부 기록 요약·상세, 콘텐츠 설명은 14px.
 - Chrome으로 375px·1440px 화면의 모든 글자 크기를 측정한 결과 12px 미만 0개, 가로 넘침 없음.
 - `python scripts/check_site.py` 통과(공개 기록 16건, 테스트 4개).
+
+## 메뉴 정리와 학기 회고 추가 — 2026-11-28
+
+- CONTENT(블로그 소개) 영역 삭제, 메뉴를 HOME / ABOUT / EXPERIENCE / PROJECTS / LEARNING / REFLECTION / CONTACT로 변경.
+- PROJECTS 링크를 https://hangdo-brush.vercel.app/ 로 변경, 상태를 '준비 중'에서 '공개 중'으로 수정.
+- REFLECTION(학기 회고) 영역 추가. 본문은 직접 쓴 글이며 프로그램 이름 표기(Supabase, VS Code 등)만 맞춤.
+- 375px에서 메뉴를 한 줄 가로 스크롤로 바꿔 상단 고정 영역 높이를 줄임. 375·1440px에서 12px 미만 글자 0개, 가로 넘침 없음. `check_site.py` 통과.
