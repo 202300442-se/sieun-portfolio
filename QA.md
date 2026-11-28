@@ -62,3 +62,10 @@ GitHub Actions Deploy portfolio #6 성공(run 37187087692), 공개 사이트에�
 - 공부 제목과 Observe/Create/Connect Bold 700 확인. 이메일 Bold 700·밑줄 0px, 기존 대비 1pt 축소.
 - ABOUT 배경 #F4F3E9, 로고 opacity .1과 15도 회전, 구분선 제거 및 작은 원 표시 확인.
 - 375px 가로 넘침 없음. 로고 배경과 텍스트 겹침의 가독성 시각 확인. 배포 검사와 공개 데이터 보호 4개 테스트 통과.
+
+## 교수님 피드백 반영 점검 — 2026-11-28
+
+- 상단 `NEXTAI · AI-powered talent profile concept`, 하단 `NEXTAI · FICTIONAL PROFILE CONCEPT` 문구를 삭제하고 `GLOBAL SALES PORTFOLIO`로 교체.
+- `portfolio.css`에서 8~11px 글자 크기 21곳을 12px로 상향. 휴대전화(600px 이하)에서 공부 기록 요약·상세, 콘텐츠 설명은 14px.
+- Chrome으로 375px·1440px 화면의 모든 글자 크기를 측정한 결과 12px 미만 0개, 가로 넘침 없음.
+- `python scripts/check_site.py` 통과(공개 기록 16건, 테스트 4개).
